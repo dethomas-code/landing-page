@@ -121,3 +121,55 @@ button {
 .card p {
   color: var(--gray-text);
 }
+
+.quote {
+  background-color: var(--light-gray);
+  padding: 4rem 0;
+}
+
+.quote blockquote {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.quote p {
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--gray-text);
+}
+
+.quote cite {
+  display: block;
+  text-align: right;
+  margin-top: 1rem;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--blue);
+  color: var(--light);
+  max-width: 900px;
+  margin: 4rem auto;
+  padding: 3rem 4rem;
+  border-radius: 6px;
+}
+
+.cta h3 {
+  font-size: 24px;
+}
+
+.cta button {
+  background-color: transparent;
+  border: 2px solid var(--light);
+}
+
+footer {
+  color: var(--light-gray);
+  text-align: center;
+  padding: 2rem;
+}
